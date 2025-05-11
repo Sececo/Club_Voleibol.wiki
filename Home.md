@@ -1,4 +1,3 @@
-***
 # ¡Bienvenido! 😎
 **Aquí podrás encontrar la documentación correspondiente al proyecto.** 🔎
 ## _¿Qué documentación?_  🤔
