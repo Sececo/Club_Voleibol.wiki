@@ -1,5 +1,3 @@
-### **CU14 \- Gestionar Cuenta de Usuario**
-
 ## **Actor Principal:**
 
 * Sistema (invocado por un Caso de Uso Padre, ej. CU01 \- Registrar Nuevo Deportista, CU\_XX \- Registrar Nuevo Administrador).
