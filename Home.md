@@ -1,1 +1,12 @@
-Welcome to the Club_Voleibol wiki!
+***
+# ¡Bienvenido! 😎
+**Aquí podrás encontrar la documentación correspondiente al proyecto.** 🔎
+## _¿Qué documentación?_  🤔
+- Planteamiento del problema e información general del proyecto. 
+- Requisitos Funcionales y No Funcionales.
+- Casos de Uso.
+- Tabla de relaciones entre los Requisitos No Funcionales y los Casos de Uso.
+- Product Backlog.
+- Kanban.
+- Planeación de los Sprints.
+***
