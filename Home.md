@@ -7,5 +7,4 @@
 - Tabla de relaciones entre los Requisitos No Funcionales y los Casos de Uso.
 - Product Backlog.
 - Kanban.
-- Planeación de los Sprints.
 ***
